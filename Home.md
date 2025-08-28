@@ -9,3 +9,5 @@ Welcome to the Preparation wiki!
 [Transformer](https://github.com/igheyas/Preparation/wiki/Transformer)
 
 [LLM](https://github.com/igheyas/Preparation/wiki/LLM)
+
+[Ejor Paper]()
