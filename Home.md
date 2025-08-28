@@ -3,3 +3,5 @@ Welcome to the Preparation wiki!
 [Python](https://github.com/igheyas/Preparation/wiki/Python)
 
 [Performance Metrics](https://github.com/igheyas/Preparation/wiki/Performance-Metrics)
+
+[Data Structure: OpenCV,Scikit-learn, Tensorflow, Keras, Pytorch](https://github.com/igheyas/Preparation/wiki/Data-Structure%E2%80%90Python)
