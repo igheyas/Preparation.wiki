@@ -33,3 +33,12 @@
 <img width="1762" height="830" alt="image" src="https://github.com/user-attachments/assets/1db1d067-7a2b-4117-a51c-b109141fddeb" />
 <img width="1724" height="576" alt="image" src="https://github.com/user-attachments/assets/7af93a9d-1981-435f-a913-0baa526dda24" />
 <img width="1876" height="462" alt="image" src="https://github.com/user-attachments/assets/de72cb27-08a2-458e-88cc-1a3356f20a16" />
+
+# Section 2: Explanation
+# Teacher C
+<img width="1802" height="644" alt="image" src="https://github.com/user-attachments/assets/88cd53c9-e7e3-477a-8739-41582fa854ca" />
+<img width="1772" height="546" alt="image" src="https://github.com/user-attachments/assets/e6235753-158a-48a5-badc-6dc95401d526" />
+<img width="1666" height="424" alt="image" src="https://github.com/user-attachments/assets/a929ceed-5afc-4a6c-b6d7-67fb286605d9" />
+<img width="1700" height="658" alt="image" src="https://github.com/user-attachments/assets/166243e8-c512-4c57-ac8c-89df929a22ea" />
+<img width="1488" height="780" alt="image" src="https://github.com/user-attachments/assets/bace7e8e-cf36-4a8c-9d9b-0e35da1b2988" />
+<img width="1298" height="472" alt="image" src="https://github.com/user-attachments/assets/28b54731-acee-4cdb-8b6b-4d176a2d935d" />
