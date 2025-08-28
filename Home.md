@@ -7,3 +7,5 @@ Welcome to the Preparation wiki!
 [Data Structure: OpenCV,Scikit-learn, Tensorflow, Keras, Pytorch](https://github.com/igheyas/Preparation/wiki/Data-Structure%E2%80%90Python)
 
 [Transformer](https://github.com/igheyas/Preparation/wiki/Transformer)
+
+[LLM](https://github.com/igheyas/Preparation/wiki/LLM)
