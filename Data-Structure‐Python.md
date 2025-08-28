@@ -61,3 +61,57 @@ print(accuracy_score(y, pred))
 ```
 <img width="1608" height="898" alt="image" src="https://github.com/user-attachments/assets/948732f7-c06c-44bb-a730-da7129adf79b" />
 <img width="852" height="298" alt="image" src="https://github.com/user-attachments/assets/c78c7195-12b5-4dad-8251-63265cc0f6ab" />
+
+
+# Data structures in TensorFlow
+<img width="1418" height="532" alt="image" src="https://github.com/user-attachments/assets/c3de0990-d6e5-48a7-a472-a3740ec2705a" />
+
+```python
+import tensorflow as tf
+
+# scalar
+a = tf.constant(5)
+print(a.shape)   # ()
+
+# vector
+b = tf.constant([1, 2, 3])
+print(b.shape)   # (3,)
+
+# matrix
+c = tf.constant([[1, 2], [3, 4]])
+print(c.shape)   # (2, 2)
+
+# 3D tensor
+d = tf.ones((3, 4, 2))
+print(d.shape)   # (3, 4, 2)
+
+```
+<img width="944" height="544" alt="image" src="https://github.com/user-attachments/assets/8ad94826-f1f8-4bae-bb6e-fde1d21541b3" />
+
+```python
+W = tf.Variable(tf.random.normal([2, 2]))
+
+```
+<img width="1356" height="204" alt="image" src="https://github.com/user-attachments/assets/db1620da-07d2-48d3-8945-d6222c40f777" />
+
+```python
+dataset = tf.data.Dataset.from_tensor_slices(([1,2,3], [4,5,6]))
+for x, y in dataset:
+    print(x.numpy(), y.numpy())
+
+```
+<img width="1394" height="526" alt="image" src="https://github.com/user-attachments/assets/4bda44b2-f51f-4cab-bf30-12a6823fe003" />
+
+```python
+from tensorflow.keras import layers, models
+
+model = models.Sequential([
+    layers.Dense(64, activation='relu'),
+    layers.Dense(10, activation='softmax')
+])
+
+```
+<img width="1168" height="346" alt="image" src="https://github.com/user-attachments/assets/24c7264c-ab6a-4786-9a38-299d42625935" />
+
+<img width="1498" height="686" alt="image" src="https://github.com/user-attachments/assets/23b82507-683f-4ec7-81fe-c7822d6db7c9" />
+<img width="1532" height="582" alt="image" src="https://github.com/user-attachments/assets/c1cf849d-cb50-4b36-b175-37bb8a71ef27" />
