@@ -115,3 +115,139 @@ model = models.Sequential([
 
 <img width="1498" height="686" alt="image" src="https://github.com/user-attachments/assets/23b82507-683f-4ec7-81fe-c7822d6db7c9" />
 <img width="1532" height="582" alt="image" src="https://github.com/user-attachments/assets/c1cf849d-cb50-4b36-b175-37bb8a71ef27" />
+
+
+# Data structures in Keras.
+<img width="1408" height="544" alt="image" src="https://github.com/user-attachments/assets/004d27e0-02ca-4f79-bee9-46846ed1c7bc" />
+
+```python
+import tensorflow as tf
+x = tf.constant([[1, 2], [3, 4]])
+print(type(x))  # <class 'tensorflow.python.framework.ops.EagerTensor'>
+
+```
+<img width="1106" height="496" alt="image" src="https://github.com/user-attachments/assets/d2debdfd-ef21-4800-9d2b-38560dda09cd" />
+
+```python
+from tensorflow.keras import layers
+dense = layers.Dense(10, activation="relu")
+
+```
+<img width="1176" height="398" alt="image" src="https://github.com/user-attachments/assets/dc69031d-399c-4e57-b890-428c73b0e935" />
+
+```python
+from tensorflow.keras import models, layers
+
+model = models.Sequential([
+    layers.Dense(64, activation='relu'),
+    layers.Dense(10, activation='softmax')
+])
+
+```
+<img width="1140" height="166" alt="image" src="https://github.com/user-attachments/assets/bd53051f-24cb-43e2-b1aa-6b1e9acd33d6" />
+
+```python
+from tensorflow.keras import optimizers
+opt = optimizers.Adam(learning_rate=0.001)
+
+```
+(e) Loss Functions & Metrics
+
+Encapsulated as objects or functions.
+
+Define how performance is measured and optimized.
+
+```python
+from tensorflow.keras import losses, metrics
+loss_fn = losses.CategoricalCrossentropy()
+metric = metrics.Accuracy()
+
+```
+
+<img width="1324" height="1000" alt="image" src="https://github.com/user-attachments/assets/c17c5b67-cb55-4e95-8914-577c85fd8076" />
+<img width="1526" height="870" alt="image" src="https://github.com/user-attachments/assets/494effe6-e7bb-4738-8894-469ff207b93c" />
+<img width="1658" height="542" alt="image" src="https://github.com/user-attachments/assets/ecd7faa6-d180-4250-b837-56c8bcce514c" />
+
+# Data structures in PyTorch
+<img width="1508" height="514" alt="image" src="https://github.com/user-attachments/assets/cccc3a3f-9d7e-4e00-80ca-d0615c4eba0b" />
+
+```python
+import torch
+
+# scalar
+a = torch.tensor(5)
+print(a.shape)   # torch.Size([])
+
+# vector
+b = torch.tensor([1, 2, 3])
+print(b.shape)   # torch.Size([3])
+
+# matrix
+c = torch.tensor([[1, 2], [3, 4]])
+print(c.shape)   # torch.Size([2, 2])
+
+```
+<img width="1366" height="548" alt="image" src="https://github.com/user-attachments/assets/716258ac-79f5-44d1-9457-11e16307eb0e" />
+
+```python
+x = torch.tensor([2.0, 3.0], requires_grad=True)
+
+```
+<img width="976" height="258" alt="image" src="https://github.com/user-attachments/assets/2c057532-c48f-470e-8fa8-b53d22c1d33e" />
+
+```python
+from torch.utils.data import Dataset
+
+class MyDataset(Dataset):
+    def __init__(self, data, labels):
+        self.data = data
+        self.labels = labels
+    def __len__(self):
+        return len(self.data)
+    def __getitem__(self, idx):
+        return self.data[idx], self.labels[idx]
+
+```
+<img width="1188" height="154" alt="image" src="https://github.com/user-attachments/assets/139fa923-7383-4191-8ee4-78b1c11272d4" />
+
+```python
+from torch.utils.data import DataLoader
+loader = DataLoader(MyDataset(torch.arange(10), torch.arange(10)), batch_size=2, shuffle=True)
+
+for batch in loader:
+    print(batch)
+
+```
+<img width="982" height="194" alt="image" src="https://github.com/user-attachments/assets/0f37a46a-f1fd-474e-9254-cc1ebc42d22f" />
+
+```python
+<img width="982" height="194" alt="image" src="https://github.com/user-attachments/assets/b896b485-4101-4977-9685-e95b5c8a00d6" />
+
+```
+<img width="1298" height="466" alt="image" src="https://github.com/user-attachments/assets/ce64fa0d-7a47-4f5b-9b6f-d825937508c7" />
+
+```python
+import torch.optim as optim
+optimizer = optim.SGD(model.parameters(), lr=0.01)
+
+```
+
+<img width="1026" height="246" alt="image" src="https://github.com/user-attachments/assets/d6d9740f-89aa-425a-984c-9fb6f26c91c0" />
+
+```python
+criterion = nn.CrossEntropyLoss()
+
+```
+
+<img width="1368" height="200" alt="image" src="https://github.com/user-attachments/assets/ec8a6539-56b7-4a3b-b14d-0f59b6765d5b" />
+
+```python
+x = torch.tensor(2.0, requires_grad=True)
+y = x**2 + 3*x
+y.backward()
+print(x.grad)   # derivative: dy/dx = 2x + 3 = 7
+
+```
+<img width="1556" height="912" alt="image" src="https://github.com/user-attachments/assets/5843d295-86b1-4c95-b46c-efd3aa99b084" />
+
+<img width="1520" height="514" alt="image" src="https://github.com/user-attachments/assets/eca698a5-30af-4f70-b2b4-02a315748382" />
