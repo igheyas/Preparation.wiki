@@ -6,3 +6,58 @@
 <img width="1436" height="420" alt="image" src="https://github.com/user-attachments/assets/efcaf970-cb03-481c-a0d1-bcec93ef6714" />
 <img width="1524" height="962" alt="image" src="https://github.com/user-attachments/assets/ea5947b4-2dce-43c9-9579-f4da01bdcc66" />
 <img width="1422" height="284" alt="image" src="https://github.com/user-attachments/assets/c54967a2-4e5d-49b5-8344-cee24cb388e9" />
+
+# Data structures in scikit-learn.
+<img width="1486" height="422" alt="image" src="https://github.com/user-attachments/assets/28641197-f218-4499-a55f-01915f3ed1dd" />
+<img width="1130" height="636" alt="image" src="https://github.com/user-attachments/assets/ed2df7ba-b18d-4aa9-aacd-7c1b0b52b7d9" />
+
+```python
+import numpy as np
+from sklearn.datasets import load_iris
+
+iris = load_iris()
+X = iris.data        # numpy array, shape (150, 4)
+y = iris.target      # numpy array, shape (150,)
+
+```
+<img width="1246" height="268" alt="image" src="https://github.com/user-attachments/assets/0d451622-6a12-4cfd-801d-d97fcadb12bb" />
+
+```python
+print(iris.keys())     # ['data', 'target', 'frame', 'target_names', 'DESCR', 'feature_names']
+print(iris.data[:5])   # first 5 samples
+print(iris.feature_names)
+
+```
+
+<img width="1522" height="458" alt="image" src="https://github.com/user-attachments/assets/7822bc43-df2f-4f15-8cb7-58de323acb7d" />
+<img width="1032" height="410" alt="image" src="https://github.com/user-attachments/assets/10f658d9-3352-4b46-8c32-e516e7341a8e" />
+<img width="996" height="218" alt="image" src="https://github.com/user-attachments/assets/97113da0-2b71-49de-9173-704d16278de6" />
+
+```python
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import StandardScaler
+from sklearn.svm import SVC
+
+pipe = Pipeline([
+    ("scaler", StandardScaler()),
+    ("svm", SVC())
+])
+pipe.fit(X, y)
+
+```
+<img width="1074" height="210" alt="image" src="https://github.com/user-attachments/assets/f8780603-62a6-4bc8-88ee-ef7fdbdbd8d4" />
+
+```python
+from sklearn.model_selection import train_test_split
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2)
+
+```
+<img width="912" height="220" alt="image" src="https://github.com/user-attachments/assets/f19d79e7-4fdb-468f-9e90-7411169a88a1" />
+
+```python
+from sklearn.metrics import accuracy_score
+print(accuracy_score(y, pred))
+
+```
+<img width="1608" height="898" alt="image" src="https://github.com/user-attachments/assets/948732f7-c06c-44bb-a730-da7129adf79b" />
+<img width="852" height="298" alt="image" src="https://github.com/user-attachments/assets/c78c7195-12b5-4dad-8251-63265cc0f6ab" />
