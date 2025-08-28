@@ -7,4 +7,4 @@ Examples of LLMs include [BERT](https://github.com/iffatAGheyas/transformer-expe
 ![image](https://github.com/user-attachments/assets/49dfaf94-d5dc-40b9-8fb8-31bc158317ae)
 
 👉 For detailed information about Large Language Models (LLMs), visit the page:
-[Large Language Model](https://github.com/iffatAGheyas/transformer-experiments/wiki/LLM)
+[Large Language Model](https://github.com/igheyas/Preparation/wiki/LLM)
