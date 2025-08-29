@@ -17,3 +17,93 @@
 <img width="1712" height="878" alt="image" src="https://github.com/user-attachments/assets/3e9ce502-e3dd-4c46-abeb-34c7be039723" />
 <img width="1832" height="756" alt="image" src="https://github.com/user-attachments/assets/ce5c42e8-f4d0-48e5-b1f7-3fcef6d89604" />
 <img width="1922" height="666" alt="image" src="https://github.com/user-attachments/assets/7b134b85-6475-4b6e-add5-190b5badc4d6" />
+
+## Student: ok now explain the steps of implementing LLM in pytorch
+## Teacher C
+<img width="1790" height="1028" alt="image" src="https://github.com/user-attachments/assets/2539d710-d4a1-440c-a5e0-43aebd4b37ec" />
+
+```python
+import torch
+from transformers import AutoTokenizer, AutoModelForCausalLM, DataCollatorForLanguageModeling
+
+tokenizer = AutoTokenizer.from_pretrained("gpt2")
+model     = AutoModelForCausalLM.from_pretrained("gpt2")
+collator  = DataCollatorForLanguageModeling(tokenizer, mlm=False)
+
+texts = ["your training text here ...", "more lines ..."]
+enc = tokenizer(texts, return_tensors="pt", padding=True, truncation=True)
+loader = [(enc["input_ids"], enc["attention_mask"])]
+
+opt = torch.optim.AdamW(model.parameters(), lr=5e-5)
+model.train()
+for input_ids, attn in loader:
+    out  = model(input_ids=input_ids, attention_mask=attn, labels=input_ids)
+    loss = out.loss
+    opt.zero_grad()
+    loss.backward()
+    opt.step()
+
+model.eval()
+prompt = tokenizer("Hello", return_tensors="pt")
+gen_ids = model.generate(**prompt, max_length=30, do_sample=True, top_p=0.9)
+print(tokenizer.decode(gen_ids[0], skip_special_tokens=True))
+
+```
+<img width="1896" height="1012" alt="image" src="https://github.com/user-attachments/assets/c6f85ab8-37c6-4318-a82c-0170955c635f" />
+
+```python
+import torch, torch.nn as nn, math
+
+class MiniGPT(nn.Module):
+    def __init__(self, vocab_size, d_model=256, n_heads=4, n_layers=4, max_len=256):
+        super().__init__()
+        self.tok = nn.Embedding(vocab_size, d_model)
+        self.pos = nn.Embedding(max_len, d_model)
+        layer = nn.TransformerEncoderLayer(d_model, n_heads, dim_feedforward=4*d_model, batch_first=True)
+        self.enc = nn.TransformerEncoder(layer, num_layers=n_layers)
+        self.lm_head = nn.Linear(d_model, vocab_size)
+
+    def forward(self, x):
+        B, T = x.size()
+        pos = torch.arange(T, device=x.device).unsqueeze(0)
+        h = self.tok(x) + self.pos(pos)
+        # causal mask: block attention to future tokens
+        mask = torch.triu(torch.ones(T, T, device=x.device), diagonal=1).bool()
+        h = self.enc(h, mask)  # (B,T,d_model)
+        return self.lm_head(h) # logits
+
+# ---- training idea ----
+# inputs: shape [B, T], targets: same tokens shifted by 1
+vocab_size = 30000
+model = MiniGPT(vocab_size)
+opt = torch.optim.AdamW(model.parameters(), lr=3e-4)
+loss_fn = nn.CrossEntropyLoss()
+
+x = torch.randint(0, vocab_size, (8, 128))  # toy batch
+y = x[:, 1:].contiguous()                    # next-token targets
+inp = x[:, :-1]                              # inputs aligned to targets
+
+logits = model(inp)                          # [B, T-1, vocab]
+loss = loss_fn(logits.reshape(-1, vocab_size), y.reshape(-1))
+loss.backward(); opt.step(); opt.zero_grad()
+
+```
+<img width="1388" height="554" alt="image" src="https://github.com/user-attachments/assets/fb5a11fd-b6a9-4e30-8ffc-9c923c8ac906" />
+<img width="1986" height="962" alt="image" src="https://github.com/user-attachments/assets/c423ae99-15cb-4f18-9abb-da500d80ca64" />
+
+## Student: what is padding and masks in LLM--explain in easy term
+
+## Teacher C
+
+<img width="1734" height="894" alt="image" src="https://github.com/user-attachments/assets/cfc22928-0e92-47f2-86cb-3bb878889d1c" />
+
+<img width="1702" height="702" alt="image" src="https://github.com/user-attachments/assets/10c3b3d9-db7d-4cca-a03f-6283af93bfc5" />
+
+<img width="1792" height="724" alt="image" src="https://github.com/user-attachments/assets/0b498a7e-dcb0-429a-9188-ad8b1dc4cd0d" />
+<img width="1872" height="574" alt="image" src="https://github.com/user-attachments/assets/ac2f71c3-1975-4d1a-a256-7ac69a408ea9" />
+<img width="1514" height="628" alt="image" src="https://github.com/user-attachments/assets/0df4bd05-37f7-4624-b868-aaadbe5f3f2d" />
+<img width="1236" height="726" alt="image" src="https://github.com/user-attachments/assets/d79a9a52-1670-4951-8af0-b84798789dc5" />
+<img width="1900" height="896" alt="image" src="https://github.com/user-attachments/assets/e4057006-e639-48f3-b9fa-31d1f26729b9" />
+<img width="1856" height="846" alt="image" src="https://github.com/user-attachments/assets/ee52dc93-0736-4883-9fcb-7c12d22b4c05" />
+<img width="1624" height="564" alt="image" src="https://github.com/user-attachments/assets/2b06c364-ac30-4fd4-9572-9496dbf23aec" />
+<img width="1858" height="884" alt="image" src="https://github.com/user-attachments/assets/e43f396b-9a43-434a-a074-bd46f772055a" />
