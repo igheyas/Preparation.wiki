@@ -1,5 +1,5 @@
-# Large Language Model (LLM)  
-### By Dr Iffat Gheyas
+# Large Language Model (LLM) in detail
+
 ![image](https://github.com/user-attachments/assets/d6012409-e54d-413b-ae80-fb713118189f)
 ![image](https://github.com/user-attachments/assets/7035bd76-eae4-4449-99b2-5d694b46eef8)
 ![image](https://github.com/user-attachments/assets/46dd5eb0-2183-45dc-b27a-dc27715e1500)
@@ -202,3 +202,6 @@ Here are some of the most influential and widely used transformer-based LLMs. Cl
 - [BioBERT](BioBERT) — BERT pre-trained on biomedical corpora  
 - [SciBERT](SciBERT) — BERT for scientific text  
 - [CodeBERT](CodeBERT) — BERT trained on programming languages  
+
+
+[LLM Summary]()
