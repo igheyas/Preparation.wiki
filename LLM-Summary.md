@@ -107,3 +107,27 @@ loss.backward(); opt.step(); opt.zero_grad()
 <img width="1856" height="846" alt="image" src="https://github.com/user-attachments/assets/ee52dc93-0736-4883-9fcb-7c12d22b4c05" />
 <img width="1624" height="564" alt="image" src="https://github.com/user-attachments/assets/2b06c364-ac30-4fd4-9572-9496dbf23aec" />
 <img width="1858" height="884" alt="image" src="https://github.com/user-attachments/assets/e43f396b-9a43-434a-a074-bd46f772055a" />
+
+## Student: what is encoder only LLM? explain the major features of BERT?
+
+## Teacher C:
+<img width="1742" height="736" alt="image" src="https://github.com/user-attachments/assets/ca969204-fabd-4396-a7a5-7657de2c3911" />
+<img width="1738" height="824" alt="image" src="https://github.com/user-attachments/assets/dc01285b-7056-498b-9308-e57b91941f3b" />
+<img width="1652" height="576" alt="image" src="https://github.com/user-attachments/assets/ab04d252-7b8b-4319-88c3-ea3ff193e064" />
+<img width="1790" height="852" alt="image" src="https://github.com/user-attachments/assets/c0d420f1-2282-44fb-9bd8-6ebb9c69c40c" />
+
+## Student :Now explain decoder only LLM model? explain the characteristic feature of GPT 4?
+
+## Teacher C
+<img width="1638" height="702" alt="image" src="https://github.com/user-attachments/assets/e7f1d364-04e9-4a2c-8396-66a9a23dacaa" />
+<img width="1822" height="990" alt="image" src="https://github.com/user-attachments/assets/db803c20-f1d7-4a94-ae75-6809d3651ec4" />
+<img width="1752" height="354" alt="image" src="https://github.com/user-attachments/assets/e03c81fc-7d94-4b41-a5a3-f82ce582fa51" />
+<img width="1894" height="538" alt="image" src="https://github.com/user-attachments/assets/96b0b4eb-f345-4510-a3fc-5a860c4ce397" />
+
+## Student: Now explain Encoder–Decoder LLM Models (Text-to-Text)? Explain the characteristics of T5 and BART
+## Teacher C
+<img width="1662" height="574" alt="image" src="https://github.com/user-attachments/assets/81392263-1773-47ee-b860-d7314244d7ff" />
+
+<img width="1904" height="966" alt="image" src="https://github.com/user-attachments/assets/0446221b-9ed9-41e4-a142-af2d390da843" />
+<img width="1696" height="904" alt="image" src="https://github.com/user-attachments/assets/a8b45e91-28d8-42f8-94d8-7e4dc942d332" />
+<img width="1740" height="542" alt="image" src="https://github.com/user-attachments/assets/113c33de-8f0a-4cfd-bdb1-40dc348b9a11" />
