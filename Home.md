@@ -24,4 +24,6 @@ Welcome to the Preparation wiki!
 
 [LSTM_New](https://github.com/igheyas/Preparation/wiki/LSTM)
 
+[LSTM_Comprehensive]()
+
 [Ejor Paper]()
