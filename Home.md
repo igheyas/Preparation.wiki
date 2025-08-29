@@ -6,6 +6,8 @@ Welcome to the Preparation wiki!
 
 [PyTorch and TensorFlow](https://github.com/igheyas/Preparation/wiki/Pytorch-and-Tensorflow)
 
+[Scikit-Learn](https://github.com/igheyas/Preparation/wiki/Scikit-Learn)
+
 [Performance Metrics](https://github.com/igheyas/Preparation/wiki/Performance-Metrics)
 
 [Data Structure: OpenCV,Scikit-learn, Tensorflow, Keras, Pytorch](https://github.com/igheyas/Preparation/wiki/Data-Structure%E2%80%90Python)
