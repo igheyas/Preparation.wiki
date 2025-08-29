@@ -69,3 +69,12 @@ ret, mtx, dist, rvecs, tvecs = cv2.calibrateCamera(obj_points, img_points, gray.
 
 ```
 <img width="1848" height="836" alt="image" src="https://github.com/user-attachments/assets/a13f4ea1-c1a7-47fd-ae8c-0def6fc89b5d" />
+
+# Applications of OpenCV
+<img width="1834" height="1044" alt="image" src="https://github.com/user-attachments/assets/caccf63a-ef14-482e-a2c1-3afeecef9c43" />
+<img width="1726" height="812" alt="image" src="https://github.com/user-attachments/assets/ab3fcaab-b97a-4823-b8f7-f9396f663dd5" />
+<img width="1270" height="836" alt="image" src="https://github.com/user-attachments/assets/aeaf3da1-f1dc-4aa0-ac5d-1c7e8e6a8bbd" />
+<img width="1254" height="716" alt="image" src="https://github.com/user-attachments/assets/7070ebe7-9563-4e3b-8c95-fb8d663cd059" />
+<img width="1164" height="812" alt="image" src="https://github.com/user-attachments/assets/8fed5f83-f121-4470-99ef-60edbdfecb90" />
+<img width="1780" height="770" alt="image" src="https://github.com/user-attachments/assets/518906c5-b80e-4758-b283-b9f75ae2ae4a" />
+
