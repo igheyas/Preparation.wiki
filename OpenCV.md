@@ -36,3 +36,36 @@ cv2.waitKey(0)
 
 ```
 <img width="1798" height="526" alt="image" src="https://github.com/user-attachments/assets/d77ccc89-0ce1-4060-a387-3a2a864b6b10" />
+
+# Camera Calibration
+<img width="1844" height="918" alt="image" src="https://github.com/user-attachments/assets/bcb8c878-9af4-4df4-8b88-4b922544938e" />
+<img width="1348" height="492" alt="image" src="https://github.com/user-attachments/assets/080a599a-3bbd-4d12-9787-043dd2b87576" />
+<img width="1866" height="858" alt="image" src="https://github.com/user-attachments/assets/8e2aa0e8-6acc-4596-b503-f0e7a9dd5ca0" />
+
+# Example in OpenCV
+
+```python
+import cv2
+import numpy as np
+
+# Chessboard size
+pattern_size = (9, 6)
+obj_points = []  # 3D points in real world
+img_points = []  # 2D points in image
+
+# Suppose we capture images of chessboard
+gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+ret, corners = cv2.findChessboardCorners(gray, pattern_size)
+
+if ret:
+    img_points.append(corners)
+    # add corresponding 3D points for the chessboard
+    objp = np.zeros((np.prod(pattern_size), 3), np.float32)
+    objp[:,:2] = np.indices(pattern_size).T.reshape(-1, 2)
+    obj_points.append(objp)
+
+# Once enough images are collected:
+ret, mtx, dist, rvecs, tvecs = cv2.calibrateCamera(obj_points, img_points, gray.shape[::-1], None, None)
+
+```
+<img width="1848" height="836" alt="image" src="https://github.com/user-attachments/assets/a13f4ea1-c1a7-47fd-ae8c-0def6fc89b5d" />
