@@ -20,4 +20,6 @@ Welcome to the Preparation wiki!
 
 [LLM Summary](https://github.com/igheyas/Preparation/wiki/LLM-Summary)
 
+[VAE](https://github.com/igheyas/Preparation/wiki/VAE)
+
 [Ejor Paper]()
