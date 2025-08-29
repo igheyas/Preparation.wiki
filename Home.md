@@ -22,4 +22,6 @@ Welcome to the Preparation wiki!
 
 [VAE](https://github.com/igheyas/Preparation/wiki/VAE)
 
+[LSTM_New](https://github.com/igheyas/Preparation/wiki/LSTM)
+
 [Ejor Paper]()
