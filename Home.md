@@ -4,6 +4,8 @@ Welcome to the Preparation wiki!
 
 [OpenCV](https://github.com/igheyas/Preparation/wiki/OpenCV)
 
+[PyTorch and TensorFlow](https://github.com/igheyas/Preparation/wiki/Pytorch-and-Tensorflow)
+
 [Performance Metrics](https://github.com/igheyas/Preparation/wiki/Performance-Metrics)
 
 [Data Structure: OpenCV,Scikit-learn, Tensorflow, Keras, Pytorch](https://github.com/igheyas/Preparation/wiki/Data-Structure%E2%80%90Python)
