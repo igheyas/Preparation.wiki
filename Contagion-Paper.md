@@ -66,3 +66,8 @@
 <img width="1716" height="830" alt="image" src="https://github.com/user-attachments/assets/75819342-3202-4361-96e6-3f1fb2608e7c" />
 <img width="1656" height="704" alt="image" src="https://github.com/user-attachments/assets/bd59b4d6-afc7-496f-9ac2-c3a949f3de6c" />
 <img width="1806" height="920" alt="image" src="https://github.com/user-attachments/assets/834875b5-8586-48f2-beb1-2ce5e6ac048c" />
+
+# what is port here? various network services?
+<img width="1900" height="952" alt="image" src="https://github.com/user-attachments/assets/24962639-c430-49fb-be7f-35ffee08a555" />
+
+<img width="1794" height="898" alt="image" src="https://github.com/user-attachments/assets/258f8062-be93-4fe9-8c66-bc6e2174fbba" />
