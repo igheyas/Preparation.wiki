@@ -26,6 +26,32 @@ Spoken Version
 <img width="1746" height="368" alt="image" src="https://github.com/user-attachments/assets/5d3080ac-516e-46ee-bbf4-33c651b973a0" />
 <img width="1742" height="1010" alt="image" src="https://github.com/user-attachments/assets/6cdc23ea-ce5e-4d5d-8d2c-bb0ac2fd7cf2" />
 <img width="1760" height="860" alt="image" src="https://github.com/user-attachments/assets/c05ef3f6-2097-4d3b-9dd0-6bc50b5869d5" />
+<img width="1886" height="974" alt="image" src="https://github.com/user-attachments/assets/26c1c8e5-ce59-4d24-968b-e7c416debb26" />
+<img width="1860" height="806" alt="image" src="https://github.com/user-attachments/assets/d708fba0-751f-4bed-ab49-e8866dda2335" />
+<img width="2022" height="840" alt="image" src="https://github.com/user-attachments/assets/db63d6c1-f86a-4bbc-9cfc-1cb5b95f1553" />
+<img width="1700" height="896" alt="image" src="https://github.com/user-attachments/assets/a3613d4a-bbb3-4e8a-9f05-ffb9710c205a" />
+<img width="1778" height="902" alt="image" src="https://github.com/user-attachments/assets/54211c2a-44de-44b8-877c-c67eae641c43" />
+<img width="1824" height="780" alt="image" src="https://github.com/user-attachments/assets/b3574576-0a22-43d7-ae44-52e952e376eb" />
+<img width="1792" height="418" alt="image" src="https://github.com/user-attachments/assets/1d21ce7a-37ec-431a-b5f7-36a332f9a722" />
+<img width="1894" height="684" alt="image" src="https://github.com/user-attachments/assets/fd6622b5-1453-4701-8b6c-783bbd1c1074" />
+<img width="1836" height="788" alt="image" src="https://github.com/user-attachments/assets/adf00ef2-1201-4af3-9766-7c1400b84516" />
+<img width="1748" height="740" alt="image" src="https://github.com/user-attachments/assets/f90a03e2-da50-4247-b59f-065690bf8930" />
+<img width="1764" height="948" alt="image" src="https://github.com/user-attachments/assets/d567039a-a60a-4c09-a26a-c3d71844545e" />
+<img width="1600" height="782" alt="image" src="https://github.com/user-attachments/assets/85c0ee2f-4d99-4a88-b7b2-860f07baf330" />
+<img width="1756" height="352" alt="image" src="https://github.com/user-attachments/assets/7a5e240c-61da-4d03-898e-c30a5ac69344" />
+<img width="1878" height="502" alt="image" src="https://github.com/user-attachments/assets/f26112e1-b620-427e-bbda-d8e4d3c36ab6" />
+<img width="1478" height="654" alt="image" src="https://github.com/user-attachments/assets/1b328bed-1b00-4650-a879-59db18866e5b" />
+<img width="1786" height="846" alt="image" src="https://github.com/user-attachments/assets/da2d4c7f-af82-474b-9102-f5f9b987dc7f" />
+<img width="1794" height="392" alt="image" src="https://github.com/user-attachments/assets/046a18a6-2d83-40ff-b72b-8d41dd290a89" />
+<img width="1890" height="990" alt="image" src="https://github.com/user-attachments/assets/085c73ab-ed21-4fab-9646-afb87b39b468" />
+<img width="1726" height="622" alt="image" src="https://github.com/user-attachments/assets/2988f79b-622d-468c-849a-daa7b89688d4" />
+<img width="1812" height="498" alt="image" src="https://github.com/user-attachments/assets/7d467fec-8c15-4a45-8c2b-c89b80d32c40" />
+<img width="1812" height="514" alt="image" src="https://github.com/user-attachments/assets/27085e39-7894-46c2-8828-fda0d4f5e49d" />
+<img width="1832" height="694" alt="image" src="https://github.com/user-attachments/assets/b61f3ed7-6538-4d24-ba7d-cd2efc505885" />
+<img width="1780" height="700" alt="image" src="https://github.com/user-attachments/assets/a940a5dc-7b98-4910-bb42-f979a2f599e1" />
+<img width="1750" height="670" alt="image" src="https://github.com/user-attachments/assets/ddbc6329-c491-4b49-ae43-6018b73596fc" />
+<img width="1848" height="554" alt="image" src="https://github.com/user-attachments/assets/4da48c3c-58b5-484b-a17e-7d365cd2aabc" />
+<img width="1778" height="476" alt="image" src="https://github.com/user-attachments/assets/ca2c4f0e-71a6-42c7-9af4-ded01b1c8589" />
 
 Response:
 Revised Paragraph
