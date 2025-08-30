@@ -28,6 +28,6 @@ Welcome to the Preparation wiki!
 
 [Ejor Paper](https://github.com/igheyas/Preparation/wiki/Ejor-Paper)
 
-[Contagion Paper]()
+[Contagion Paper](https://github.com/igheyas/Preparation/wiki/Contagion-Paper)
 
 [Interview Question: Strengths and Weakness](https://github.com/igheyas/Preparation/wiki/Interview-question-strengths-weaknesses)
