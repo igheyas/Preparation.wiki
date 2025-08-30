@@ -26,6 +26,8 @@ Welcome to the Preparation wiki!
 
 [LSTM_Comprehensive](https://github.com/igheyas/Preparation/wiki/LSTM-comprehensive)
 
-[Ejor Paper]()
+[Ejor Paper](https://github.com/igheyas/Preparation/wiki/Ejor-Paper)
+
+[Contagion Paper]()
 
 [Interview Question: Strengths and Weakness](https://github.com/igheyas/Preparation/wiki/Interview-question-strengths-weaknesses)
