@@ -71,3 +71,17 @@
 <img width="1900" height="952" alt="image" src="https://github.com/user-attachments/assets/24962639-c430-49fb-be7f-35ffee08a555" />
 
 <img width="1794" height="898" alt="image" src="https://github.com/user-attachments/assets/258f8062-be93-4fe9-8c66-bc6e2174fbba" />
+
+## In this paper, jump in network traffic volume on a port is considered an attack--right?
+<img width="1758" height="622" alt="image" src="https://github.com/user-attachments/assets/ac7e2a0a-60f7-4522-b3b2-f20588b39b13" />
+<img width="1908" height="962" alt="image" src="https://github.com/user-attachments/assets/15362bbf-b307-43d1-94c1-f2b7caac881e" />
+
+## can you describe in plain english the datasets they used for this work? It's source etc
+<img width="1748" height="630" alt="image" src="https://github.com/user-attachments/assets/440f2493-cb65-4b5f-b90b-c47bf81a163b" />
+<img width="1782" height="762" alt="image" src="https://github.com/user-attachments/assets/7ad8ff5f-4cad-48ec-9aa0-58e97de530bb" />
+<img width="1774" height="690" alt="image" src="https://github.com/user-attachments/assets/517b3c33-6359-4963-b8a4-ecce06318a8d" />
+<img width="1846" height="598" alt="image" src="https://github.com/user-attachments/assets/69f88738-d2c2-4b35-a89f-1d23d7e627b7" />
+
+## Do the data contain a time series of daily attack volumes or network traffic volumes (jump means denial of service attack)?
+<img width="1758" height="648" alt="image" src="https://github.com/user-attachments/assets/599fbc35-7061-45b9-9396-b2bb492e1fae" />
+<img width="1840" height="824" alt="image" src="https://github.com/user-attachments/assets/4d184971-369e-4acf-8b94-8da96c96c671" />
