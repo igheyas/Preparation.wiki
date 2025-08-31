@@ -127,3 +127,8 @@ for t in 1 to N_iterations:
 <img width="1634" height="790" alt="image" src="https://github.com/user-attachments/assets/733dd630-3065-4a3c-a676-2418b18380fb" />
 <img width="1732" height="778" alt="image" src="https://github.com/user-attachments/assets/3726ac7b-51cd-4b53-838e-e0983a7a6058" />
 <img width="1640" height="928" alt="image" src="https://github.com/user-attachments/assets/540f1da0-dd8d-4556-affb-ebd5a4d1b0f2" />
+
+# is game theory a numerical algorithm?
+<img width="1780" height="552" alt="image" src="https://github.com/user-attachments/assets/402da28a-76f7-407a-a43e-e1f6e0fd033d" />
+<img width="1746" height="628" alt="image" src="https://github.com/user-attachments/assets/e0fdaf48-38bc-4b83-8b36-ba7e5ec1a688" />
+<img width="1772" height="780" alt="image" src="https://github.com/user-attachments/assets/1bfffeed-85bc-428e-b8ae-4d131e1d91c9" />
