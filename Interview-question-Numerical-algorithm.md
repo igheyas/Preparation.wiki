@@ -107,6 +107,7 @@ for l in 1..L:
 # how gibbs sampling works--explain step by step
 <img width="1636" height="1000" alt="image" src="https://github.com/user-attachments/assets/1daf01f8-c9a5-45a3-b22d-ec919994f198" />
 <img width="1562" height="740" alt="image" src="https://github.com/user-attachments/assets/16c0977b-5735-46c0-8601-170c102b7b1f" />
+
 ```python
 # Initialize all variables
 for t in 1 to N_iterations:
@@ -116,24 +117,3 @@ for t in 1 to N_iterations:
 # After burn-in, collect samples
 
 ```
-<img width="1586" height="378" alt="image" src="https://github.com/user-attachments/assets/33d3f941-cf1c-4f95-be8b-264c86fea276" />
-
-# can you explain Metropolis–Hastings algorithm step by step in easy way
-<img width="1736" height="860" alt="image" src="https://github.com/user-attachments/assets/ac31fd02-481c-433c-9b94-43c17e599ae1" />
-<img width="1670" height="618" alt="image" src="https://github.com/user-attachments/assets/13ecac14-a849-4cce-8e78-4b285d1b5319" />
-<img width="1680" height="832" alt="image" src="https://github.com/user-attachments/assets/11eb3210-c269-49d3-97d1-401094c5ca2a" />
-
-# can you explain expectation maximisation algorithm step by step in easy way
-<img width="1634" height="790" alt="image" src="https://github.com/user-attachments/assets/733dd630-3065-4a3c-a676-2418b18380fb" />
-<img width="1732" height="778" alt="image" src="https://github.com/user-attachments/assets/3726ac7b-51cd-4b53-838e-e0983a7a6058" />
-<img width="1640" height="928" alt="image" src="https://github.com/user-attachments/assets/540f1da0-dd8d-4556-affb-ebd5a4d1b0f2" />
-
-# is game theory a numerical algorithm?
-<img width="1780" height="552" alt="image" src="https://github.com/user-attachments/assets/402da28a-76f7-407a-a43e-e1f6e0fd033d" />
-<img width="1746" height="628" alt="image" src="https://github.com/user-attachments/assets/e0fdaf48-38bc-4b83-8b36-ba7e5ec1a688" />
-<img width="1772" height="780" alt="image" src="https://github.com/user-attachments/assets/1bfffeed-85bc-428e-b8ae-4d131e1d91c9" />
-
-# is game theory a numerical algorithm?
-<img width="1836" height="566" alt="image" src="https://github.com/user-attachments/assets/548f73bd-241d-4ef3-9216-790ce09c667a" />
-<img width="1936" height="950" alt="image" src="https://github.com/user-attachments/assets/66e8df4f-b890-44da-9990-e738f7af723c" />
-<img width="1876" height="636" alt="image" src="https://github.com/user-attachments/assets/31d9b4f7-5e20-4b7f-bbd0-7428a9b7ee3e" />
