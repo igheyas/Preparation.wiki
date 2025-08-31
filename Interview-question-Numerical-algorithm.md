@@ -117,7 +117,8 @@ for t in 1 to N_iterations:
 # After burn-in, collect samples
 
 ```
-# New Start
+
+
 <img width="1586" height="378" alt="image" src="https://github.com/user-attachments/assets/33d3f941-cf1c-4f95-be8b-264c86fea276" />
 
 # can you explain Metropolis–Hastings algorithm step by step in easy way
@@ -134,10 +135,4 @@ for t in 1 to N_iterations:
 <img width="1780" height="552" alt="image" src="https://github.com/user-attachments/assets/402da28a-76f7-407a-a43e-e1f6e0fd033d" />
 <img width="1746" height="628" alt="image" src="https://github.com/user-attachments/assets/e0fdaf48-38bc-4b83-8b36-ba7e5ec1a688" />
 <img width="1772" height="780" alt="image" src="https://github.com/user-attachments/assets/1bfffeed-85bc-428e-b8ae-4d131e1d91c9" />
-
-# is game theory a numerical algorithm?
-<img width="1836" height="566" alt="image" src="https://github.com/user-attachments/assets/548f73bd-241d-4ef3-9216-790ce09c667a" />
-<img width="1936" height="950" alt="image" src="https://github.com/user-attachments/assets/66e8df4f-b890-44da-9990-e738f7af723c" />
-<img width="1876" height="636" alt="image" src="https://github.com/user-attachments/assets/31d9b4f7-5e20-4b7f-bbd0-7428a9b7ee3e" />
-
 
