@@ -35,3 +35,6 @@ Welcome to the Preparation wiki!
 [Interview Question: Strengths and Weakness](https://github.com/igheyas/Preparation/wiki/Interview-question-strengths-weaknesses)
 
 [Interview Question: Knowledge of Numerical Methods](https://github.com/igheyas/Preparation/wiki/Interview-question-Numerical-algorithm)
+
+
+[Interview Question HPC](https://github.com/igheyas/Preparation/wiki/Interview-Question-HPC-Cloud-Computing-Virtualisation-containerisation)
