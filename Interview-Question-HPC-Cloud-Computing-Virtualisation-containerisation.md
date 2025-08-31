@@ -66,3 +66,6 @@ python myscript.py
 <img width="1910" height="1034" alt="image" src="https://github.com/user-attachments/assets/313be77e-6f89-477e-b425-db944e4e354d" />
 <img width="1736" height="566" alt="image" src="https://github.com/user-attachments/assets/e61bac2d-77ea-4d0f-a02a-2a9b6085dd56" />
 <img width="1830" height="814" alt="image" src="https://github.com/user-attachments/assets/e1492dfe-c4a6-4e20-ad52-2da7868f4adc" />
+<img width="1790" height="1136" alt="image" src="https://github.com/user-attachments/assets/3e73c3bf-043c-4ec0-a8d2-bb0bc0f2d389" />
+<img width="1878" height="1004" alt="image" src="https://github.com/user-attachments/assets/ccab32b2-ab5d-4af0-b5fd-feaf2353e65e" />
+<img width="1770" height="606" alt="image" src="https://github.com/user-attachments/assets/0846128c-f2e2-4b1e-9f62-e2407deb6057" />
