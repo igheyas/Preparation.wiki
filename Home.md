@@ -38,3 +38,5 @@ Welcome to the Preparation wiki!
 
 
 [Interview Question HPC](https://github.com/igheyas/Preparation/wiki/Interview-Question-HPC-Cloud-Computing-Virtualisation-containerisation)
+
+[Interview Question: Github Ubuntu](https://github.com/igheyas/Preparation/wiki/Interview-Question-Github-Ubuntu)
