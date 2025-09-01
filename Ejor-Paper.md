@@ -1,3 +1,12 @@
+
+<img width="2002" height="1062" alt="image" src="https://github.com/user-attachments/assets/9a5a8fc6-78fd-4c38-9c87-5fdb71e6b949" />
+
+<img width="1830" height="882" alt="image" src="https://github.com/user-attachments/assets/49ac5256-bf84-4159-a5d7-6b78d41bf1e7" />
+
+<img width="1864" height="924" alt="image" src="https://github.com/user-attachments/assets/5b405f8a-fa13-49a3-a713-9e5a9f65df32" />
+
+##########################################
+
 # Student: can you explain the attached paper in detail--what has been done and how it has been done. I have to present it in a job interview
 
 # Teacher C:
