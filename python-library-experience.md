@@ -62,3 +62,4 @@ optimizer = optim.Adam(model.parameters(), lr=0.01)
 <img width="1766" height="574" alt="image" src="https://github.com/user-attachments/assets/85367a35-28d1-4d61-8ed1-fd9886d79390" />
 <img width="1592" height="548" alt="image" src="https://github.com/user-attachments/assets/332888cb-05a4-44b8-add7-5f14d9695357" />
 <img width="1468" height="866" alt="image" src="https://github.com/user-attachments/assets/709db663-41a6-4440-8421-286471f8318c" />
+<img width="1774" height="746" alt="image" src="https://github.com/user-attachments/assets/ff0aba8e-a69c-4254-bd79-105f0652bb2d" />
