@@ -43,4 +43,4 @@ Welcome to the Preparation wiki!
 
 [Bayesian](https://github.com/igheyas/Preparation/wiki/Bayesian)
 
-[Signal Processing](https://github.com/igheyas/Preparation/wiki/Bayesian)
+[Signal Processing](https://github.com/igheyas/Preparation/wiki/signal-processing)
