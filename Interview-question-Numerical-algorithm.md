@@ -136,3 +136,8 @@ for t in 1 to N_iterations:
 <img width="1746" height="628" alt="image" src="https://github.com/user-attachments/assets/e0fdaf48-38bc-4b83-8b36-ba7e5ec1a688" />
 <img width="1772" height="780" alt="image" src="https://github.com/user-attachments/assets/1bfffeed-85bc-428e-b8ae-4d131e1d91c9" />
 
+
+# Heuristics
+<img width="1834" height="826" alt="image" src="https://github.com/user-attachments/assets/fa00d817-12e0-4416-8b5a-98844bc0747c" />
+<img width="1820" height="926" alt="image" src="https://github.com/user-attachments/assets/43c8db24-a3fe-4c2a-bbe0-549c9a74edb4" />
+<img width="1816" height="364" alt="image" src="https://github.com/user-attachments/assets/6453df6e-126f-43d7-9bbf-1fb2175147ac" />
