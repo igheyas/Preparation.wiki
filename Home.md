@@ -43,6 +43,8 @@ Welcome to the Preparation wiki!
 
 [Interview Question: Python Library Experience](https://github.com/igheyas/Preparation/wiki/python-library-experience)
 
+[IQ: Attention to Detail](https://github.com/igheyas/Preparation/wiki/attention-to-detail)
+
 [API](https://github.com/igheyas/Preparation/wiki/API)
 
 [Bayesian](https://github.com/igheyas/Preparation/wiki/Bayesian)
