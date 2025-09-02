@@ -41,6 +41,8 @@ Welcome to the Preparation wiki!
 
 [Interview Question: Github Ubuntu](https://github.com/igheyas/Preparation/wiki/Interview-Question-Github-Ubuntu)
 
+[Interview Question: Python Library Experience](https://github.com/igheyas/Preparation/wiki/python-library-experience)
+
 [Bayesian](https://github.com/igheyas/Preparation/wiki/Bayesian)
 
 [Signal Processing](https://github.com/igheyas/Preparation/wiki/signal-processing)
