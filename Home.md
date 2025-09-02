@@ -59,3 +59,6 @@ Welcome to the Preparation wiki!
 [SVM](https://github.com/igheyas/Preparation/wiki/SVM)
 
 [Differential Privacy](https://github.com/igheyas/Preparation/wiki/Differential-Privacy)
+
+
+[NLP](https://github.com/igheyas/Preparation/wiki/NLP)
