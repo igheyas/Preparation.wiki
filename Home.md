@@ -36,6 +36,7 @@ Welcome to the Preparation wiki!
 
 [Interview Question: Knowledge of Numerical Methods](https://github.com/igheyas/Preparation/wiki/Interview-question-Numerical-algorithm)
 
+[Interview Question: Enthusiastic & Flexible Approach to Work](https://github.com/igheyas/Preparation/wiki/Flexible-and-enthusiastic-approach-to-work)
 
 [Interview Question HPC](https://github.com/igheyas/Preparation/wiki/Interview-Question-HPC-Cloud-Computing-Virtualisation-containerisation)
 
