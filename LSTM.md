@@ -23,3 +23,12 @@
 <img width="1762" height="836" alt="image" src="https://github.com/user-attachments/assets/2202c2b6-302a-4b35-b38a-14409d0636c0" />
 <img width="1782" height="784" alt="image" src="https://github.com/user-attachments/assets/7dddad0b-5744-4ecb-9273-e84573c76693" />
 <img width="1696" height="366" alt="image" src="https://github.com/user-attachments/assets/de54a327-6a98-4865-8c05-a8439679c9d0" />
+
+---
+
+## In LSTM--talks about how and where it deals with long term memory and short term memory
+
+<img width="1836" height="796" alt="image" src="https://github.com/user-attachments/assets/402980e2-1a2c-4fab-aa10-ca86a74fe1f7" />
+<img width="1840" height="876" alt="image" src="https://github.com/user-attachments/assets/c140c788-32c0-4388-9928-99606bf959a7" />
+<img width="1782" height="972" alt="image" src="https://github.com/user-attachments/assets/2013fec4-5c26-4bdf-8fd3-e4911a581600" />
+<img width="1832" height="578" alt="image" src="https://github.com/user-attachments/assets/736575c1-ec6d-4684-b267-0c707d7100ca" />
