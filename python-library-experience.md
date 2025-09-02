@@ -63,3 +63,17 @@ optimizer = optim.Adam(model.parameters(), lr=0.01)
 <img width="1592" height="548" alt="image" src="https://github.com/user-attachments/assets/332888cb-05a4-44b8-add7-5f14d9695357" />
 <img width="1468" height="866" alt="image" src="https://github.com/user-attachments/assets/709db663-41a6-4440-8421-286471f8318c" />
 <img width="1774" height="746" alt="image" src="https://github.com/user-attachments/assets/ff0aba8e-a69c-4254-bd79-105f0652bb2d" />
+
+# Numpy
+<img width="1798" height="894" alt="image" src="https://github.com/user-attachments/assets/8b6f3d15-28b0-44a7-aa5c-b5212a51cea8" />
+<img width="1778" height="514" alt="image" src="https://github.com/user-attachments/assets/f2fb14b4-b1e4-47ae-9d58-8728399461ea" />
+
+# Pandas
+<img width="1254" height="716" alt="image" src="https://github.com/user-attachments/assets/848ab6f0-b93e-4e7c-aeec-45a26ba52cb4" />
+<img width="1784" height="1064" alt="image" src="https://github.com/user-attachments/assets/4d8cf7ce-40e3-4cd7-8cca-e9219d9a3b4b" />
+<img width="1900" height="892" alt="image" src="https://github.com/user-attachments/assets/a3e4c1d9-5117-48ec-961a-52b8e44b35bc" />
+<img width="1236" height="550" alt="image" src="https://github.com/user-attachments/assets/140d139c-2b71-4270-9fb6-fc2a40bef988" />
+<img width="1744" height="692" alt="image" src="https://github.com/user-attachments/assets/94a55062-bcfa-43f0-a85a-544d9dffa412" />
+<img width="1666" height="400" alt="image" src="https://github.com/user-attachments/assets/670cdc37-4ddb-4b76-a74e-fa3d2c1e65f9" />
+<img width="1698" height="756" alt="image" src="https://github.com/user-attachments/assets/1e792cd1-77e2-4786-a04a-6c89679d62c5" />
+<img width="1868" height="996" alt="image" src="https://github.com/user-attachments/assets/f56abd12-0d35-4ebb-bf34-05f0a4f046ec" />
