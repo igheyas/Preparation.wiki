@@ -55,3 +55,5 @@ Welcome to the Preparation wiki!
 [OpenStreetMap](https://github.com/igheyas/Preparation/wiki/OpenstreetMap)
 
 [MCMC](https://github.com/igheyas/Preparation/wiki/MCMC)
+
+[SVM](https://github.com/igheyas/Preparation/wiki/SVM)
