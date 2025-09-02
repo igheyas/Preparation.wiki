@@ -62,3 +62,5 @@ Welcome to the Preparation wiki!
 
 
 [NLP](https://github.com/igheyas/Preparation/wiki/NLP)
+
+[SQL](https://github.com/igheyas/Preparation/wiki/SQL)
