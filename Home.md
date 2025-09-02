@@ -57,3 +57,5 @@ Welcome to the Preparation wiki!
 [MCMC](https://github.com/igheyas/Preparation/wiki/MCMC)
 
 [SVM](https://github.com/igheyas/Preparation/wiki/SVM)
+
+[Differential Privacy](https://github.com/igheyas/Preparation/wiki/Differential-Privacy)
