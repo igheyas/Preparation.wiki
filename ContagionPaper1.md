@@ -75,5 +75,66 @@
 <img width="1722" height="800" alt="image" src="https://github.com/user-attachments/assets/d1ec03f1-2430-48a0-9a66-adc0e9b7e72e" />
 <img width="1888" height="972" alt="image" src="https://github.com/user-attachments/assets/cc2f9935-d990-4545-8a3b-a2dee10e59c2" />
 
+# Student: see the paper--it uses jump-diffusion model--did it use stochastic differential equation?
+# Teacher G:
+<img width="1592" height="922" alt="image" src="https://github.com/user-attachments/assets/0f905c41-7ee7-424a-9b68-125731bda26a" />
+
+<img width="1640" height="830" alt="image" src="https://github.com/user-attachments/assets/21ba3127-1a4f-4f16-ac29-39d5b6bf66a9" />
+
+# Student: so authors used Jump--is a random variance? They also used stochastic conditional volatility--random variance? They also use constant drift? Please explain properly
+
+# Teacher G:
+<img width="1574" height="722" alt="image" src="https://github.com/user-attachments/assets/86d7cab0-54c5-4dc6-8aff-dcd054bbcb06" />
+
+<img width="1622" height="800" alt="image" src="https://github.com/user-attachments/assets/5c01a124-2357-49ec-8fcb-9f9411d37b65" />
+
+<img width="1584" height="818" alt="image" src="https://github.com/user-attachments/assets/6bec121e-b57e-414c-a919-5fc343581eed" />
+<img width="1506" height="848" alt="image" src="https://github.com/user-attachments/assets/05792ad7-8096-4d1c-8621-dfc213d7a2e1" />
+
+# Student: How they solve their stochastic differential equation--numerically? So ordinary regression function is a differential equation? they also have variance* Gaussian random error--right? So why not they also stochastic
+
+# Teacher G:
+<img width="1530" height="584" alt="image" src="https://github.com/user-attachments/assets/91054644-7602-4b49-bdcd-aa8c66e91163" />
+
+<img width="1532" height="766" alt="image" src="https://github.com/user-attachments/assets/fa5fd7ea-3280-4e7a-a829-b72fe6022afb" />
+<img width="1600" height="706" alt="image" src="https://github.com/user-attachments/assets/a2157fb0-9dec-4334-8a9b-a7a5d4735d40" />
+<img width="1738" height="1008" alt="image" src="https://github.com/user-attachments/assets/2ecf0c83-90ba-42c6-b9eb-c83fd8631ff9" />
+<img width="1602" height="438" alt="image" src="https://github.com/user-attachments/assets/5c34242d-d3ed-410c-b97d-5750c235a757" />
+
+# Student: Why the paper's work is stochastic differential equation--explain--did it differentiate everything by time---explain me easy way. I have problem in understanding differential and stochastic differential equations
+
+# Teacher G:
+<img width="1770" height="944" alt="image" src="https://github.com/user-attachments/assets/9ea517bc-b12a-4ff4-a86f-275484d71c15" />
+<img width="1566" height="808" alt="image" src="https://github.com/user-attachments/assets/32281a73-4e91-4f3a-b2fa-2e9a96b04c4d" />
+<img width="1544" height="798" alt="image" src="https://github.com/user-attachments/assets/98047ca5-6b50-4603-b70d-1375c83fac3c" />
+
+# Student: what was the full equation of of jump diffusion model in the paper including jump part, volatility part and drift part--explain each term
+
+<img width="1744" height="832" alt="image" src="https://github.com/user-attachments/assets/d2650fa8-ea2f-42e5-9562-16795543e16c" />
+
+<img width="1554" height="520" alt="image" src="https://github.com/user-attachments/assets/e1d3a290-c0d3-431a-af42-fcc999768f61" />
+<img width="1720" height="928" alt="image" src="https://github.com/user-attachments/assets/2404e099-4385-438a-95c5-58a8c965e1e7" />
+<img width="1532" height="688" alt="image" src="https://github.com/user-attachments/assets/c75d6053-de72-4df0-bd54-0208f6415759" />
 
 
+# Student: drift means mean
+
+# Teacher G:
+<img width="1722" height="848" alt="image" src="https://github.com/user-attachments/assets/341cd511-7ecc-48df-917a-53898a58991e" />
+<img width="1454" height="218" alt="image" src="https://github.com/user-attachments/assets/2ccf5633-a1f1-4816-8c14-1d69f68de18a" />
+
+# Student: The paper uses GMM to solve the stochastic differential equation--right? Can you explain GMM simple language step by step
+# Teacher G;
+<img width="1650" height="568" alt="image" src="https://github.com/user-attachments/assets/b1ed42e9-0690-4c7d-a4eb-38a76594720b" />
+<img width="1790" height="860" alt="image" src="https://github.com/user-attachments/assets/969d5ec4-3d2c-4e6b-813b-fc4af8551458" />
+<img width="1416" height="276" alt="image" src="https://github.com/user-attachments/assets/d1ae4a24-cdbb-4fb6-bed6-dfccb66353eb" />
+<img width="1620" height="674" alt="image" src="https://github.com/user-attachments/assets/71865c9d-10a3-42f9-afe4-80a831f6977e" />
+<img width="1498" height="798" alt="image" src="https://github.com/user-attachments/assets/be4301c9-7c35-432a-892f-5da5c90021b4" />
+<img width="1556" height="446" alt="image" src="https://github.com/user-attachments/assets/f39e0ee4-18e9-4b16-a4bd-2af2bbe7cec7" />
+
+# Student: GMM do not estimate skewness and kurtosis?
+
+# Teacher G:
+<img width="1652" height="892" alt="image" src="https://github.com/user-attachments/assets/6d836250-8ace-47bc-bbbf-1b99115c1b56" />
+<img width="1766" height="978" alt="image" src="https://github.com/user-attachments/assets/3b1d332d-8119-4b31-b253-596842d0f7d5" />
+<img width="1440" height="146" alt="image" src="https://github.com/user-attachments/assets/25e906f3-c9f8-4223-84d1-4e722e2518fc" />
