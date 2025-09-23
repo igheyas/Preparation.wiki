@@ -30,3 +30,6 @@
 # Student: How jump part is estimated in the paper--do we need maximum likelihood, neural networks?--which learning algorithm is used to predict jump
 
 # Teacher C:
+<img width="1742" height="1068" alt="image" src="https://github.com/user-attachments/assets/8be8a49e-bf1e-4f78-8623-e31a4bac95b1" />
+<img width="1716" height="1078" alt="image" src="https://github.com/user-attachments/assets/424bbba5-4d0a-46d2-855e-216c92959462" />
+<img width="1800" height="404" alt="image" src="https://github.com/user-attachments/assets/fecc43f1-0cb1-4bb3-8dee-3d2b8ef4bbd3" />
