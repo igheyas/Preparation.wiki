@@ -33,3 +33,47 @@
 <img width="1742" height="1068" alt="image" src="https://github.com/user-attachments/assets/8be8a49e-bf1e-4f78-8623-e31a4bac95b1" />
 <img width="1716" height="1078" alt="image" src="https://github.com/user-attachments/assets/424bbba5-4d0a-46d2-855e-216c92959462" />
 <img width="1800" height="404" alt="image" src="https://github.com/user-attachments/assets/fecc43f1-0cb1-4bb3-8dee-3d2b8ef4bbd3" />
+
+# Student: You said: "The unknown parameters — drift μ, volatility θ, mean jump intensity λ, decay α, impact β,"--what is impact beta?
+
+# Teacher C:
+<img width="1662" height="848" alt="image" src="https://github.com/user-attachments/assets/f367d41f-a5ac-46f5-830d-c0dfc2d8398e" />
+<img width="1626" height="1012" alt="image" src="https://github.com/user-attachments/assets/964a879c-2d52-4acc-a38a-763cdb9a104d" />
+<img width="1778" height="376" alt="image" src="https://github.com/user-attachments/assets/30af8fbc-e7d6-461d-bc62-fd7473c4b3f2" />
+
+# Student: what is cascading contagion and risk?
+<img width="1710" height="872" alt="image" src="https://github.com/user-attachments/assets/6e19005f-d806-4fc5-9e1b-860ca8ba027a" />
+
+<img width="1720" height="876" alt="image" src="https://github.com/user-attachments/assets/416e4b31-dfc2-4ee8-a66f-f9da1966c7ce" />
+<img width="1702" height="874" alt="image" src="https://github.com/user-attachments/assets/8a761dbd-93bb-4cf7-95d2-25080495a96a" />
+<img width="1642" height="446" alt="image" src="https://github.com/user-attachments/assets/50910fd6-c44a-4226-bada-24ac2062f792" />
+
+# Student: In the paper what is dxt---the attack rate of the port of interest? The predictor variables are the drift, stochastic volatility and jump in the same port and other ports?
+# Teacher C:
+<img width="1538" height="812" alt="image" src="https://github.com/user-attachments/assets/cfafd7b9-64ca-40ad-bffd-3fc45009f2f8" />
+
+<img width="1686" height="876" alt="image" src="https://github.com/user-attachments/assets/1b46dcea-b7cc-4914-b380-2f45e230e4f8" />
+<img width="1684" height="972" alt="image" src="https://github.com/user-attachments/assets/ab3087f4-b3c8-4b5f-b4a6-780595996fe5" />
+<img width="1566" height="224" alt="image" src="https://github.com/user-attachments/assets/643d0d17-6d6b-407b-9cf3-ae72c896b915" />
+
+# Student: can you teach me differential equation and stochastic differential equation for an interview
+# Teacher G:
+<img width="1540" height="800" alt="image" src="https://github.com/user-attachments/assets/d9cd2154-54f6-4703-8283-d5eed231ae38" />
+<img width="1684" height="588" alt="image" src="https://github.com/user-attachments/assets/77f4ba7d-5109-455b-8198-7604b3697c3b" />
+<img width="1606" height="810" alt="image" src="https://github.com/user-attachments/assets/ca79c890-41f2-4464-8c6d-a7b0c5cf01d8" />
+<img width="1614" height="720" alt="image" src="https://github.com/user-attachments/assets/dd8d965a-731b-4498-9004-031ed1faab8e" />
+<img width="1750" height="896" alt="image" src="https://github.com/user-attachments/assets/d7a7ddc5-140f-46bf-bed9-8ebb7391167e" />
+<img width="1658" height="856" alt="image" src="https://github.com/user-attachments/assets/ebc8ab6d-ed9e-4598-9ecd-e6b8ccda56b1" />
+<img width="1894" height="816" alt="image" src="https://github.com/user-attachments/assets/1f3aa285-9a4a-4d6c-8619-7886714aa14a" />
+<img width="1758" height="656" alt="image" src="https://github.com/user-attachments/assets/bf290edb-1762-47ac-b897-f81fb7f73fd0" />
+<img width="1554" height="856" alt="image" src="https://github.com/user-attachments/assets/41f6111e-f8bb-4e23-bc96-0a1c08eca155" />
+
+# Student: see the paper--it uses jump-diffusion model--did it use stochastic differential equation?
+
+# Teacher G:
+<img width="1922" height="826" alt="image" src="https://github.com/user-attachments/assets/a8b52411-44b3-43e1-a319-a2501ec498b5" />
+<img width="1722" height="800" alt="image" src="https://github.com/user-attachments/assets/d1ec03f1-2430-48a0-9a66-adc0e9b7e72e" />
+<img width="1888" height="972" alt="image" src="https://github.com/user-attachments/assets/cc2f9935-d990-4545-8a3b-a2dee10e59c2" />
+
+
+
