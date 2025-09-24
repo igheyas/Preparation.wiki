@@ -138,3 +138,18 @@
 <img width="1652" height="892" alt="image" src="https://github.com/user-attachments/assets/6d836250-8ace-47bc-bbbf-1b99115c1b56" />
 <img width="1766" height="978" alt="image" src="https://github.com/user-attachments/assets/3b1d332d-8119-4b31-b253-596842d0f7d5" />
 <img width="1440" height="146" alt="image" src="https://github.com/user-attachments/assets/25e906f3-c9f8-4223-84d1-4e722e2518fc" />
+
+# Student: can you teach me stochastic differential equations
+# Teacher C:
+<img width="1954" height="1032" alt="image" src="https://github.com/user-attachments/assets/df34f465-0e88-4cc3-8d24-50d030fb32de" />
+
+<img width="1624" height="680" alt="image" src="https://github.com/user-attachments/assets/b49783d7-78d6-4b0c-903a-1334c51328c8" />
+
+# Stuent: Differential equations and stochastic differential equations also take into account the effect of other variables apart from --time--right? How the differential equation of multivariate model looks like?
+
+# Teacher C:
+<img width="1824" height="1056" alt="image" src="https://github.com/user-attachments/assets/d81ed58b-913b-4374-afd6-d9e8b864931a" />
+<img width="1398" height="790" alt="image" src="https://github.com/user-attachments/assets/b7255564-a861-4a8c-8678-1f2a968affae" />
+
+<img width="1624" height="902" alt="image" src="https://github.com/user-attachments/assets/c734d96a-e29e-4f63-ad11-15b87eb597b3" />
+<img width="1566" height="452" alt="image" src="https://github.com/user-attachments/assets/9749d90e-932c-4817-80e0-0524532f2bf9" />
