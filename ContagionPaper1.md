@@ -144,6 +144,7 @@
 <img width="1954" height="1032" alt="image" src="https://github.com/user-attachments/assets/df34f465-0e88-4cc3-8d24-50d030fb32de" />
 
 <img width="1624" height="680" alt="image" src="https://github.com/user-attachments/assets/b49783d7-78d6-4b0c-903a-1334c51328c8" />
+<img width="1354" height="970" alt="image" src="https://github.com/user-attachments/assets/92546801-e807-48b4-ac58-cd4537d56476" />
 
 # Stuent: Differential equations and stochastic differential equations also take into account the effect of other variables apart from --time--right? How the differential equation of multivariate model looks like?
 
@@ -153,3 +154,4 @@
 
 <img width="1624" height="902" alt="image" src="https://github.com/user-attachments/assets/c734d96a-e29e-4f63-ad11-15b87eb597b3" />
 <img width="1566" height="452" alt="image" src="https://github.com/user-attachments/assets/9749d90e-932c-4817-80e0-0524532f2bf9" />
+<img width="1696" height="950" alt="image" src="https://github.com/user-attachments/assets/d852accc-b503-4ca5-9595-f081a4de94b0" />
