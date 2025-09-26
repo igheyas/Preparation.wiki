@@ -166,3 +166,8 @@
 <img width="1696" height="1058" alt="image" src="https://github.com/user-attachments/assets/f11e620c-52e7-4ce9-827b-ab1f6a4c2e9c" />
 <img width="1606" height="702" alt="image" src="https://github.com/user-attachments/assets/2faa7c0a-1126-4417-a664-c5721d252f91" />
 
+# Student: How differential equations will be defined in the fruit & veg project you think--from data? expert knowledge?
+# Teacher C:
+<img width="1594" height="798" alt="image" src="https://github.com/user-attachments/assets/b562d73e-6cc7-4d1c-8b4f-70863ceda262" />
+<img width="1822" height="1300" alt="image" src="https://github.com/user-attachments/assets/6a14dfd3-7517-4d5e-8994-63ad28320bb0" />
+<img width="1740" height="678" alt="image" src="https://github.com/user-attachments/assets/7671cedf-7c77-468c-9d24-0357d496e549" />
