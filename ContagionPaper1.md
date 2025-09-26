@@ -157,3 +157,12 @@
 
 <img width="1624" height="902" alt="image" src="https://github.com/user-attachments/assets/c734d96a-e29e-4f63-ad11-15b87eb597b3" />
 <img width="1566" height="452" alt="image" src="https://github.com/user-attachments/assets/9749d90e-932c-4817-80e0-0524532f2bf9" />
+
+#Student: How differential equations are solved—calculus? How this job intends to solve the differential equations
+
+# Teacher C:
+<img width="1732" height="1190" alt="image" src="https://github.com/user-attachments/assets/50b29d5a-1f4a-4004-ac29-e1d64740c764" />
+<img width="1692" height="1040" alt="image" src="https://github.com/user-attachments/assets/6dafac2f-172f-4ca6-a3a4-f32ada57ce9c" />
+<img width="1696" height="1058" alt="image" src="https://github.com/user-attachments/assets/f11e620c-52e7-4ce9-827b-ab1f6a4c2e9c" />
+<img width="1606" height="702" alt="image" src="https://github.com/user-attachments/assets/2faa7c0a-1126-4417-a664-c5721d252f91" />
+
