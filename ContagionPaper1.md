@@ -171,3 +171,16 @@
 <img width="1594" height="798" alt="image" src="https://github.com/user-attachments/assets/b562d73e-6cc7-4d1c-8b4f-70863ceda262" />
 <img width="1822" height="1300" alt="image" src="https://github.com/user-attachments/assets/6a14dfd3-7517-4d5e-8994-63ad28320bb0" />
 <img width="1740" height="678" alt="image" src="https://github.com/user-attachments/assets/7671cedf-7c77-468c-9d24-0357d496e549" />
+
+# Student:Explain the methodology we used to determine contagion--when and for what purpose we used differential equation and for what what purpose we use eigenvalue and eigenvector--full process in easy way step by step.
+
+# Teacher C:
+<img width="1786" height="1046" alt="image" src="https://github.com/user-attachments/assets/f7ec3cdd-6f57-40e9-ab93-5b1fb663b33f" />
+<img width="1682" height="1156" alt="image" src="https://github.com/user-attachments/assets/e2bc0675-31fe-4c30-bde7-0f9901a70c24" />
+
+<img width="1638" height="812" alt="image" src="https://github.com/user-attachments/assets/4cf0bf54-9803-4555-841e-926b517687d2" />
+<img width="1544" height="538" alt="image" src="https://github.com/user-attachments/assets/09941ffb-eeb6-4ac3-9f0e-6b3804c90666" />
+<img width="1656" height="836" alt="image" src="https://github.com/user-attachments/assets/dcbb67c1-07a2-43b0-9a58-afe8174b8626" />
+<img width="1688" height="656" alt="image" src="https://github.com/user-attachments/assets/7cf6dffc-f4a8-4f01-9a92-4757c88d8398" />
+<img width="1786" height="1012" alt="image" src="https://github.com/user-attachments/assets/9cf07515-a889-4acd-892b-bce5322ce9c3" />
+<img width="1536" height="352" alt="image" src="https://github.com/user-attachments/assets/32e49b41-df7b-4c80-8d0f-70a8f79f9fc6" />
