@@ -7,3 +7,7 @@
 
 ## Gibbs Sampling
 <img width="1836" height="806" alt="image" src="https://github.com/user-attachments/assets/b81d1936-f3e1-4810-9ac3-5ba2a1065df8" />
+
+## Euler's Algorithm Vs RK45
+<img width="1780" height="1088" alt="image" src="https://github.com/user-attachments/assets/55e40623-09e2-4c8f-8841-823000e48c2a" />
+
