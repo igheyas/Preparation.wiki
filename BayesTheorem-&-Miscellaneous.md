@@ -23,3 +23,7 @@
 <img width="1802" height="740" alt="image" src="https://github.com/user-attachments/assets/fb113ad6-2949-4729-be53-8227239aff8f" />
 <img width="1802" height="740" alt="image" src="https://github.com/user-attachments/assets/4480230f-46ac-400a-8279-ab4af02ccefd" />
 <img width="1682" height="480" alt="image" src="https://github.com/user-attachments/assets/c1ba0fd8-f75c-4a03-947e-b010b9ad380f" />
+
+# Resilience 
+<img width="1750" height="1024" alt="image" src="https://github.com/user-attachments/assets/8d4f7d15-92f9-4873-83de-ffdae4a54cbf" />
+
