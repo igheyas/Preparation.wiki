@@ -11,3 +11,5 @@
 ## Euler's Algorithm Vs RK45
 <img width="1780" height="1088" alt="image" src="https://github.com/user-attachments/assets/55e40623-09e2-4c8f-8841-823000e48c2a" />
 
+## Contagion Paper
+<img width="1732" height="1372" alt="image" src="https://github.com/user-attachments/assets/b2507f3f-10e8-4b43-8afd-f18e97a20028" />
